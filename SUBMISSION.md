@@ -154,3 +154,4 @@ Provisioned via `k8s/09-grafana.yaml` and exported in [monitoring/grafana-dashbo
   `Normal` -> `Pending` -> `Firing` (`activeAt: 2026-12-18T08:59:30Z`, `alerting: 1`).
 
 ![Grafana Alert Rule](screenshots/05-grafana-alert-rule.png)
+![Grafana Alert Rule Firing](screenshots/05b-grafana-alert-firing.png)
