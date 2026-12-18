@@ -2,7 +2,9 @@
 
 - **Student Name:** Divyansh Yadav
 - **University Roll Number:** 202401100400085
+- **Branch / Section:** CSE-AIML - Section B
 - **Forked Repository:** https://github.com/12-Divyansh/SSED-ESE-Set-B
+- **Pull Request:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/77
 - **Upstream Repository:** https://github.com/atindeRR/SSED-ESE-Set-B
 - **Docker Hub Images:**
   - Backend: `divyansh127/food-backend:1.0.0` (and `:latest`) — https://hub.docker.com/r/divyansh127/food-backend
